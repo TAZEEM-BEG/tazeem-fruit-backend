@@ -1,0 +1,5 @@
+post:http://localhost:5000/api/users/register
+
+post:http://localhost:5000/api/users/login
+
+post:http://localhost:5000/api/fruits
